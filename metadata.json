@@ -1,0 +1,6 @@
+{
+  "name": "Smart Plant Monitoring System",
+  "description": "An interactive full-stack IoT plant telemetry dashboard and automated irrigation system with live hardware simulation, real ESP8266-compatible endpoints, and Gemini AI gardening diagnoses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

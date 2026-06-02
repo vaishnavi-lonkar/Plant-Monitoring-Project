@@ -1,0 +1,1123 @@
+{
+  "nodes": [
+    {
+      "id": "node-chili",
+      "name": "Siam Red Chili Pepper",
+      "species": "Capsicum annuum",
+      "threshold": 35,
+      "currentMoisture": 56,
+      "currentTemp": 28.5,
+      "currentHumidity": 55,
+      "currentLight": 850,
+      "npk": {
+        "n": 120,
+        "p": 90,
+        "k": 140
+      },
+      "pumpActive": false,
+      "manualOverride": "auto",
+      "waterTankLevel": 74.5,
+      "espStatus": "online",
+      "lastSeen": "2026-06-02T19:11:15.583Z"
+    },
+    {
+      "id": "node-monstera",
+      "name": "Swiss Cheese Fern",
+      "species": "Monstera adansonii",
+      "threshold": 45,
+      "currentMoisture": 51.7,
+      "currentTemp": 22.1,
+      "currentHumidity": 68,
+      "currentLight": 420,
+      "npk": {
+        "n": 80,
+        "p": 40,
+        "k": 90
+      },
+      "pumpActive": false,
+      "manualOverride": "auto",
+      "waterTankLevel": 86,
+      "espStatus": "online",
+      "lastSeen": "2026-06-02T19:11:15.583Z"
+    },
+    {
+      "id": "node-basil",
+      "name": "Sweet Italian Basil",
+      "species": "Ocimum basilicum",
+      "threshold": 40,
+      "currentMoisture": 49.3,
+      "currentTemp": 26.8,
+      "currentHumidity": 48,
+      "currentLight": 1200,
+      "npk": {
+        "n": 150,
+        "p": 80,
+        "k": 120
+      },
+      "pumpActive": false,
+      "manualOverride": "auto",
+      "waterTankLevel": 30,
+      "espStatus": "online",
+      "lastSeen": "2026-06-02T19:11:15.583Z"
+    }
+  ],
+  "telemetry": [
+    {
+      "timestamp": "2026-06-01T17:51:51.061Z",
+      "moisture": 50,
+      "temp": 18.2,
+      "humidity": 81,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-01T18:51:51.061Z",
+      "moisture": 48,
+      "temp": 18,
+      "humidity": 78,
+      "light": 5,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-01T19:51:51.061Z",
+      "moisture": 48,
+      "temp": 16.9,
+      "humidity": 82,
+      "light": 2,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-01T20:51:51.061Z",
+      "moisture": 46,
+      "temp": 17.2,
+      "humidity": 84,
+      "light": 2,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-01T21:51:51.061Z",
+      "moisture": 45,
+      "temp": 17.4,
+      "humidity": 80,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-01T22:51:51.061Z",
+      "moisture": 45,
+      "temp": 17.2,
+      "humidity": 84,
+      "light": 0,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-01T23:51:51.061Z",
+      "moisture": 43,
+      "temp": 18.4,
+      "humidity": 78,
+      "light": 2,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:51.061Z",
+      "moisture": 43,
+      "temp": 19.7,
+      "humidity": 74,
+      "light": 331,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T01:51:51.061Z",
+      "moisture": 41,
+      "temp": 20.8,
+      "humidity": 71,
+      "light": 548,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T02:51:51.061Z",
+      "moisture": 40,
+      "temp": 21.5,
+      "humidity": 68,
+      "light": 779,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T03:51:51.061Z",
+      "moisture": 39,
+      "temp": 23.2,
+      "humidity": 67,
+      "light": 922,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T04:51:51.061Z",
+      "moisture": 37,
+      "temp": 24.6,
+      "humidity": 59,
+      "light": 1061,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T05:51:51.061Z",
+      "moisture": 76,
+      "temp": 25.1,
+      "humidity": 59,
+      "light": 1217,
+      "isWatering": true,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T06:51:51.061Z",
+      "moisture": 73,
+      "temp": 26,
+      "humidity": 55,
+      "light": 1168,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T07:51:51.061Z",
+      "moisture": 72,
+      "temp": 26.4,
+      "humidity": 56,
+      "light": 1194,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T08:51:51.061Z",
+      "moisture": 70,
+      "temp": 26.7,
+      "humidity": 54,
+      "light": 1052,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T09:51:51.061Z",
+      "moisture": 70,
+      "temp": 26.3,
+      "humidity": 55,
+      "light": 914,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T10:51:51.061Z",
+      "moisture": 68,
+      "temp": 26.7,
+      "humidity": 52,
+      "light": 763,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T11:51:51.061Z",
+      "moisture": 66,
+      "temp": 25.2,
+      "humidity": 59,
+      "light": 509,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T12:51:51.061Z",
+      "moisture": 65,
+      "temp": 24.6,
+      "humidity": 62,
+      "light": 258,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T13:51:51.061Z",
+      "moisture": 62,
+      "temp": 23.1,
+      "humidity": 65,
+      "light": 1,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T14:51:51.061Z",
+      "moisture": 62,
+      "temp": 22.5,
+      "humidity": 65,
+      "light": 4,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T15:51:51.061Z",
+      "moisture": 60,
+      "temp": 20.7,
+      "humidity": 72,
+      "light": 5,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T16:51:51.061Z",
+      "moisture": 58,
+      "temp": 19.2,
+      "humidity": 74,
+      "light": 2,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T17:51:51.061Z",
+      "moisture": 58,
+      "temp": 18.6,
+      "humidity": 80,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-01T17:51:51.064Z",
+      "moisture": 50,
+      "temp": 18.3,
+      "humidity": 79,
+      "light": 5,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-01T18:51:51.064Z",
+      "moisture": 48,
+      "temp": 18.1,
+      "humidity": 81,
+      "light": 2,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-01T19:51:51.064Z",
+      "moisture": 48,
+      "temp": 17.2,
+      "humidity": 83,
+      "light": 2,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-01T20:51:51.064Z",
+      "moisture": 47,
+      "temp": 16.7,
+      "humidity": 83,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-01T21:51:51.064Z",
+      "moisture": 44,
+      "temp": 17,
+      "humidity": 81,
+      "light": 4,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-01T22:51:51.064Z",
+      "moisture": 43,
+      "temp": 17.3,
+      "humidity": 84,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-01T23:51:51.064Z",
+      "moisture": 43,
+      "temp": 18.6,
+      "humidity": 76,
+      "light": 5,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:51.064Z",
+      "moisture": 41,
+      "temp": 19.2,
+      "humidity": 78,
+      "light": 317,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T01:51:51.064Z",
+      "moisture": 41,
+      "temp": 20.4,
+      "humidity": 72,
+      "light": 544,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T02:51:51.064Z",
+      "moisture": 40,
+      "temp": 21.7,
+      "humidity": 68,
+      "light": 729,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T03:51:51.064Z",
+      "moisture": 37,
+      "temp": 23.8,
+      "humidity": 62,
+      "light": 937,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T04:51:51.064Z",
+      "moisture": 37,
+      "temp": 24.9,
+      "humidity": 58,
+      "light": 1083,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T05:51:51.064Z",
+      "moisture": 75,
+      "temp": 25.5,
+      "humidity": 57,
+      "light": 1165,
+      "isWatering": true,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T06:51:51.064Z",
+      "moisture": 73,
+      "temp": 26.4,
+      "humidity": 55,
+      "light": 1177,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T07:51:51.064Z",
+      "moisture": 71,
+      "temp": 26.8,
+      "humidity": 56,
+      "light": 1126,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T08:51:51.064Z",
+      "moisture": 70,
+      "temp": 26.6,
+      "humidity": 56,
+      "light": 1104,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T09:51:51.064Z",
+      "moisture": 69,
+      "temp": 26.6,
+      "humidity": 53,
+      "light": 964,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T10:51:51.064Z",
+      "moisture": 67,
+      "temp": 26,
+      "humidity": 55,
+      "light": 721,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T11:51:51.064Z",
+      "moisture": 67,
+      "temp": 25.7,
+      "humidity": 59,
+      "light": 500,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T12:51:51.064Z",
+      "moisture": 65,
+      "temp": 24,
+      "humidity": 60,
+      "light": 313,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T13:51:51.064Z",
+      "moisture": 63,
+      "temp": 23.6,
+      "humidity": 63,
+      "light": 5,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T14:51:51.064Z",
+      "moisture": 62,
+      "temp": 21.9,
+      "humidity": 69,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T15:51:51.064Z",
+      "moisture": 60,
+      "temp": 20.5,
+      "humidity": 73,
+      "light": 1,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T16:51:51.064Z",
+      "moisture": 58,
+      "temp": 19.8,
+      "humidity": 75,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T17:51:51.064Z",
+      "moisture": 58,
+      "temp": 18.1,
+      "humidity": 82,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-01T17:51:51.064Z",
+      "moisture": 50,
+      "temp": 18,
+      "humidity": 81,
+      "light": 4,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-01T18:51:51.064Z",
+      "moisture": 49,
+      "temp": 18.1,
+      "humidity": 80,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-01T19:51:51.064Z",
+      "moisture": 47,
+      "temp": 17.3,
+      "humidity": 83,
+      "light": 1,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-01T20:51:51.064Z",
+      "moisture": 46,
+      "temp": 16.5,
+      "humidity": 85,
+      "light": 1,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-01T21:51:51.064Z",
+      "moisture": 46,
+      "temp": 16.8,
+      "humidity": 83,
+      "light": 4,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-01T22:51:51.064Z",
+      "moisture": 45,
+      "temp": 17.9,
+      "humidity": 80,
+      "light": 2,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-01T23:51:51.064Z",
+      "moisture": 42,
+      "temp": 18.1,
+      "humidity": 81,
+      "light": 2,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:51.064Z",
+      "moisture": 42,
+      "temp": 19.9,
+      "humidity": 76,
+      "light": 264,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T01:51:51.064Z",
+      "moisture": 41,
+      "temp": 20.5,
+      "humidity": 72,
+      "light": 556,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T02:51:51.064Z",
+      "moisture": 40,
+      "temp": 21.9,
+      "humidity": 68,
+      "light": 713,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T03:51:51.064Z",
+      "moisture": 38,
+      "temp": 23.1,
+      "humidity": 64,
+      "light": 937,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T04:51:51.064Z",
+      "moisture": 37,
+      "temp": 24.6,
+      "humidity": 63,
+      "light": 1058,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T05:51:51.064Z",
+      "moisture": 74,
+      "temp": 25.2,
+      "humidity": 57,
+      "light": 1188,
+      "isWatering": true,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T06:51:51.064Z",
+      "moisture": 73,
+      "temp": 26.5,
+      "humidity": 56,
+      "light": 1172,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T07:51:51.064Z",
+      "moisture": 72,
+      "temp": 27.1,
+      "humidity": 54,
+      "light": 1123,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T08:51:51.064Z",
+      "moisture": 71,
+      "temp": 27.1,
+      "humidity": 53,
+      "light": 1078,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T09:51:51.064Z",
+      "moisture": 70,
+      "temp": 27.3,
+      "humidity": 50,
+      "light": 963,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T10:51:51.064Z",
+      "moisture": 67,
+      "temp": 26.4,
+      "humidity": 55,
+      "light": 757,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T11:51:51.064Z",
+      "moisture": 65,
+      "temp": 25.6,
+      "humidity": 56,
+      "light": 537,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T12:51:51.064Z",
+      "moisture": 64,
+      "temp": 24.9,
+      "humidity": 59,
+      "light": 295,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T13:51:51.064Z",
+      "moisture": 63,
+      "temp": 23.6,
+      "humidity": 63,
+      "light": 5,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T14:51:51.064Z",
+      "moisture": 62,
+      "temp": 21.8,
+      "humidity": 70,
+      "light": 1,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T15:51:51.064Z",
+      "moisture": 60,
+      "temp": 21.1,
+      "humidity": 68,
+      "light": 5,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T16:51:51.064Z",
+      "moisture": 58,
+      "temp": 19.8,
+      "humidity": 76,
+      "light": 4,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T17:51:51.064Z",
+      "moisture": 58,
+      "temp": 18.6,
+      "humidity": 77,
+      "light": 3,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T17:54:06.249Z",
+      "moisture": 42,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T17:54:06.249Z",
+      "moisture": 52,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T17:54:06.249Z",
+      "moisture": 28,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": true,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T17:55:07.906Z",
+      "moisture": 40,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T17:55:07.906Z",
+      "moisture": 50,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T17:55:07.906Z",
+      "moisture": 69,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T17:56:08.038Z",
+      "moisture": 38,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T17:56:08.038Z",
+      "moisture": 48,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T17:56:08.038Z",
+      "moisture": 67,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T17:57:08.170Z",
+      "moisture": 36,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T17:57:08.170Z",
+      "moisture": 46,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T17:57:08.170Z",
+      "moisture": 65,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T19:03:57.234Z",
+      "moisture": 40,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": true,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T19:03:57.234Z",
+      "moisture": 49,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": true,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T19:03:57.234Z",
+      "moisture": 64,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T19:04:59.695Z",
+      "moisture": 69,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T19:04:59.695Z",
+      "moisture": 64,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T19:04:59.695Z",
+      "moisture": 62,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T19:05:59.842Z",
+      "moisture": 67,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T19:05:59.842Z",
+      "moisture": 62,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T19:05:59.842Z",
+      "moisture": 60,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T19:07:00.016Z",
+      "moisture": 65,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T19:07:00.016Z",
+      "moisture": 60,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T19:07:00.016Z",
+      "moisture": 58,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T19:08:00.137Z",
+      "moisture": 63,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T19:08:00.137Z",
+      "moisture": 58,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T19:08:00.137Z",
+      "moisture": 56,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T19:09:00.339Z",
+      "moisture": 61,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T19:09:00.339Z",
+      "moisture": 56,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T19:09:00.339Z",
+      "moisture": 54,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T19:10:00.455Z",
+      "moisture": 59,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T19:10:00.455Z",
+      "moisture": 54,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T19:10:00.455Z",
+      "moisture": 52,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    },
+    {
+      "timestamp": "2026-06-02T19:11:00.561Z",
+      "moisture": 57,
+      "temp": 28.5,
+      "humidity": 55,
+      "light": 850,
+      "isWatering": false,
+      "node_id": "node-chili"
+    },
+    {
+      "timestamp": "2026-06-02T19:11:00.561Z",
+      "moisture": 52,
+      "temp": 22.1,
+      "humidity": 68,
+      "light": 420,
+      "isWatering": false,
+      "node_id": "node-monstera"
+    },
+    {
+      "timestamp": "2026-06-02T19:11:00.561Z",
+      "moisture": 50,
+      "temp": 26.8,
+      "humidity": 48,
+      "light": 1200,
+      "isWatering": false,
+      "node_id": "node-basil"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-comp-1780427060644",
+      "timestamp": "2026-06-02T19:04:20.644Z",
+      "node_id": "node-chili",
+      "nodeName": "Siam Red Chili Pepper",
+      "text": "Irrigation completed successfully for 'Siam Red Chili Pepper'. Moisture satisfied at 70%.",
+      "severity": "success"
+    },
+    {
+      "id": "alert-comp-1780427049260",
+      "timestamp": "2026-06-02T19:04:09.260Z",
+      "node_id": "node-monstera",
+      "nodeName": "Swiss Cheese Fern",
+      "text": "Irrigation completed successfully for 'Swiss Cheese Fern'. Moisture satisfied at 66%.",
+      "severity": "success"
+    },
+    {
+      "id": "alert-dry-1780423058258",
+      "timestamp": "2026-06-02T17:57:38.258Z",
+      "node_id": "node-monstera",
+      "nodeName": "Swiss Cheese Fern",
+      "text": "Dryness Threshold Met: Moisture at 45%. Starting automated irrigation.",
+      "severity": "warning"
+    },
+    {
+      "id": "alert-dry-1780423058258",
+      "timestamp": "2026-06-02T17:57:38.258Z",
+      "node_id": "node-chili",
+      "nodeName": "Siam Red Chili Pepper",
+      "text": "Dryness Threshold Met: Moisture at 35%. Starting automated irrigation.",
+      "severity": "warning"
+    },
+    {
+      "id": "alert-comp-1780422877818",
+      "timestamp": "2026-06-02T17:54:37.818Z",
+      "node_id": "node-basil",
+      "nodeName": "Sweet Italian Basil",
+      "text": "Irrigation completed successfully for 'Sweet Italian Basil'. Moisture satisfied at 70%.",
+      "severity": "success"
+    },
+    {
+      "id": "alert-1",
+      "timestamp": "2026-06-02T13:51:51.061Z",
+      "node_id": "node-basil",
+      "nodeName": "Sweet Italian Basil",
+      "text": "Soil dryness alert: Moisture level fell below 40% threshold.",
+      "severity": "danger"
+    },
+    {
+      "id": "alert-2",
+      "timestamp": "2026-06-02T13:57:51.061Z",
+      "node_id": "node-basil",
+      "nodeName": "Sweet Italian Basil",
+      "text": "Automated irrigation active: Solenoid Relay engaged DC Pump.",
+      "severity": "success"
+    }
+  ]
+}
